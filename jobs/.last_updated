@@ -1,6 +1,6 @@
 # Job Scraper Run Information
-Last updated: 2026-11-29 15:02:51 UTC
-GitHub Run ID: 46275883464
+Last updated: 2026-11-30 18:21:11 UTC
+GitHub Run ID: 46482765166
 Workflow: Job Scraper Automation
 Trigger: schedule
 Branch: main
@@ -9,8 +9,8 @@ Branch: main
 accenture: 20 jobs
 apple: 20 jobs
 meta: 10 jobs
-nvidia: 5741 jobs
+nvidia: 5750 jobs
 salesforce: 20 jobs
 tesla: 3438 jobs
 
-Total jobs across all companies: 9249
+Total jobs across all companies: 9258
